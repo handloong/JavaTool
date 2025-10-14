@@ -38,12 +38,14 @@
             this.btnSetJavaHome = new System.Windows.Forms.Button();
             this.label2 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.textBox1 = new System.Windows.Forms.TextBox();
             this.btnSelectDirecotry = new System.Windows.Forms.Button();
             this.btnSetJavaHomeIn = new System.Windows.Forms.Button();
             this.cboJavaHomes = new System.Windows.Forms.ComboBox();
             this.btnJDKDirectorySearch = new System.Windows.Forms.Button();
             this.txtJDKDirectory = new System.Windows.Forms.TextBox();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.textBox2 = new System.Windows.Forms.TextBox();
             this.btnSelectMVNDirecotry = new System.Windows.Forms.Button();
             this.btnSetMavnHome = new System.Windows.Forms.Button();
             this.cboMVNHomes = new System.Windows.Forms.ComboBox();
@@ -54,13 +56,17 @@
             this.btnUpdateMVNHome = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.txtMAVEN_HOME = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.menuToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.setRunJarOnSystemContextToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.setToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.cancelToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.tabPage2.SuspendLayout();
+            this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabControl1
@@ -68,10 +74,10 @@
             this.tabControl1.Controls.Add(this.tabPage1);
             this.tabControl1.Controls.Add(this.tabPage2);
             this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabControl1.Location = new System.Drawing.Point(0, 0);
+            this.tabControl1.Location = new System.Drawing.Point(0, 28);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(786, 373);
+            this.tabControl1.Size = new System.Drawing.Size(786, 389);
             this.tabControl1.TabIndex = 0;
             // 
             // tabPage1
@@ -81,7 +87,7 @@
             this.tabPage1.Location = new System.Drawing.Point(4, 25);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(778, 344);
+            this.tabPage1.Size = new System.Drawing.Size(778, 360);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "Java";
             this.tabPage1.UseVisualStyleBackColor = true;
@@ -98,7 +104,7 @@
             this.groupBox2.Size = new System.Drawing.Size(750, 128);
             this.groupBox2.TabIndex = 6;
             this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Quick Settings";
+            this.groupBox2.Text = "Quick Settings  (drag run jar)";
             // 
             // lblJavaVersion
             // 
@@ -160,6 +166,15 @@
             this.groupBox1.TabIndex = 5;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Jdk Search";
+            // 
+            // textBox1
+            // 
+            this.textBox1.ForeColor = System.Drawing.Color.Silver;
+            this.textBox1.Location = new System.Drawing.Point(20, 149);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.Size = new System.Drawing.Size(542, 25);
+            this.textBox1.TabIndex = 7;
+            this.textBox1.Text = "如果不生效先在 Path 环境变量添加 %JAVA_HOME%\\bin";
             // 
             // btnSelectDirecotry
             // 
@@ -223,10 +238,19 @@
             this.tabPage2.Location = new System.Drawing.Point(4, 25);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(778, 344);
+            this.tabPage2.Size = new System.Drawing.Size(778, 316);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "MVN";
             this.tabPage2.UseVisualStyleBackColor = true;
+            // 
+            // textBox2
+            // 
+            this.textBox2.ForeColor = System.Drawing.Color.Silver;
+            this.textBox2.Location = new System.Drawing.Point(30, 299);
+            this.textBox2.Name = "textBox2";
+            this.textBox2.Size = new System.Drawing.Size(542, 25);
+            this.textBox2.TabIndex = 12;
+            this.textBox2.Text = "如果不生效先在 Path 环境变量添加 %MAVEN_HOME%\\bin";
             // 
             // btnSelectMVNDirecotry
             // 
@@ -320,30 +344,55 @@
             this.txtMAVEN_HOME.TabIndex = 0;
             this.txtMAVEN_HOME.TextChanged += new System.EventHandler(this.txtMAVEN_HOME_TextChanged);
             // 
-            // textBox1
+            // menuStrip1
             // 
-            this.textBox1.ForeColor = System.Drawing.Color.Silver;
-            this.textBox1.Location = new System.Drawing.Point(20, 149);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(542, 25);
-            this.textBox1.TabIndex = 7;
-            this.textBox1.Text = "如果不生效先在 Path 环境变量添加 %JAVA_HOME%\\bin";
+            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.menuToolStripMenuItem});
+            this.menuStrip1.Location = new System.Drawing.Point(0, 0);
+            this.menuStrip1.Name = "menuStrip1";
+            this.menuStrip1.Size = new System.Drawing.Size(786, 28);
+            this.menuStrip1.TabIndex = 1;
+            this.menuStrip1.Text = "menuStrip1";
             // 
-            // textBox2
+            // menuToolStripMenuItem
             // 
-            this.textBox2.ForeColor = System.Drawing.Color.Silver;
-            this.textBox2.Location = new System.Drawing.Point(30, 299);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(542, 25);
-            this.textBox2.TabIndex = 12;
-            this.textBox2.Text = "如果不生效先在 Path 环境变量添加 %MAVEN_HOME%\\bin";
+            this.menuToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.setRunJarOnSystemContextToolStripMenuItem});
+            this.menuToolStripMenuItem.Name = "menuToolStripMenuItem";
+            this.menuToolStripMenuItem.Size = new System.Drawing.Size(65, 24);
+            this.menuToolStripMenuItem.Text = "Menu";
+            // 
+            // setRunJarOnSystemContextToolStripMenuItem
+            // 
+            this.setRunJarOnSystemContextToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.setToolStripMenuItem,
+            this.cancelToolStripMenuItem});
+            this.setRunJarOnSystemContextToolStripMenuItem.Name = "setRunJarOnSystemContextToolStripMenuItem";
+            this.setRunJarOnSystemContextToolStripMenuItem.Size = new System.Drawing.Size(272, 26);
+            this.setRunJarOnSystemContextToolStripMenuItem.Text = "RunJarOnSystemContext";
+            // 
+            // setToolStripMenuItem
+            // 
+            this.setToolStripMenuItem.Name = "setToolStripMenuItem";
+            this.setToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.setToolStripMenuItem.Text = "Set";
+            this.setToolStripMenuItem.Click += new System.EventHandler(this.setToolStripMenuItem_Click);
+            // 
+            // cancelToolStripMenuItem
+            // 
+            this.cancelToolStripMenuItem.Name = "cancelToolStripMenuItem";
+            this.cancelToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.cancelToolStripMenuItem.Text = "Cancel";
+            this.cancelToolStripMenuItem.Click += new System.EventHandler(this.cancelToolStripMenuItem_Click);
             // 
             // FrmMain
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(786, 373);
+            this.ClientSize = new System.Drawing.Size(786, 417);
             this.Controls.Add(this.tabControl1);
+            this.Controls.Add(this.menuStrip1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
@@ -360,7 +409,10 @@
             this.groupBox1.PerformLayout();
             this.tabPage2.ResumeLayout(false);
             this.tabPage2.PerformLayout();
+            this.menuStrip1.ResumeLayout(false);
+            this.menuStrip1.PerformLayout();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -393,6 +445,11 @@
         private System.Windows.Forms.TextBox txtMavenDirectory;
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem menuToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem setRunJarOnSystemContextToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem setToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem cancelToolStripMenuItem;
     }
 }
 

@@ -1,5 +1,7 @@
 ﻿using EasyTest.Customs;
+using JavaTool.Helper;
 using System;
+using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
 using System.IO;
@@ -263,6 +265,18 @@ namespace JavaTool
             {
                 SetMvnHome(mvnHome);
             }
+        }
+
+        private void setToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            RegistryHelper.CreateUserContextMenu("JavaTool_RunJar", Application.ExecutablePath, Application.ExecutablePath);
+            MessageBox.Show("CreateUserContextMenu JavaTool_RunJar OK");
+        }
+
+        private void cancelToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            RegistryHelper.DeleteUserContextMenu("JavaTool_RunJar");
+            MessageBox.Show("DeleteUserContextMenu JavaTool_RunJar OK");
         }
     }
 }

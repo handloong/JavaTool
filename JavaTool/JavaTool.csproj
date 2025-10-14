@@ -55,6 +55,8 @@
       <DependentUpon>FrmMain.cs</DependentUpon>
     </Compile>
     <Compile Include="Customs\MessageBoxEx.cs" />
+    <Compile Include="Helper\JavaRunner.cs" />
+    <Compile Include="Helper\RegistryHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="FrmMain.resx">
